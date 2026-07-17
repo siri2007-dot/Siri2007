@@ -7,14 +7,14 @@
 
 ---
 
-## 🚀 About Me
+# About Me
 
-- 🎓 B.Tech Student
-- 💻 Passionate about **Java, Python, C, MySQL, and Web Development**
-- 🌱 Currently learning **Data Structures & Algorithms, Full Stack Development, and Cloud**
-- 🧩 Solving problems on **LeetCode**
-- 🚀 Interested in **Software Development** and **Open Source**
-- 📫 Reach me at: **sirivennelaeerla@gmail.com**
+- Bsc Computer Science student
+- Passionate about **Java, Python, C, MySQL, and Web Development**
+-  Currently learning **Data Structures & Algorithms, Full Stack Development, and Cloud**
+-  Solving problems on **LeetCode**
+-  Interested in **Software Development** and **Open Source**
+-  Reach me at: **sirivennelaeerla@gmail.com**
 
 ---
 
@@ -88,20 +88,20 @@
 
 ---
 
-## ✨ Random Dev Quote
+##  Random Dev Quote
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ---
 
-## 👀 Profile Views
+##  Profile Views
 
 ![](https://komarev.com/ghpvc/?username=siri2007-dot&style=for-the-badge&color=blue)
 
 ---
 
 <p align="center">
-⭐ Thanks for visiting my profile! ⭐
+ Thanks for visiting my profile! 
 
 If you like my work, consider giving a ⭐ to my repositories.
 </p>
